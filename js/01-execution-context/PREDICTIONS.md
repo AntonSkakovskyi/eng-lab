@@ -55,9 +55,9 @@ function second () {
 second()
 ```
 
-**Prediction:**
+**Prediction:** 10
 
-**Why:**
+**Why:** Because outer variables are defined not in the place of function execution, but in the place of function declaration.
 
 ## 4. Call stack: a → b → c
 
@@ -95,9 +95,9 @@ function f (x){
 f(x)
 ```
 
-**Prediction:** We will see 10\undefined  and then 2
+**Prediction:** We will see undefined and then 2
 
-**Why:** Okay so in first console.log we will see 10 because we passing variable with value as a parameter to the function or we well see undefined because in function execution context we register new variable x, and it is hoisted with variable undefined. And in second case I think it is really obvious that we will print value of the nearest variable
+**Why:** Okay so in first console.log we will see undefined because in function execution context we register new variable x, and it is hoisted with variable undefined. And in second case I think it is really obvious that we will print value of the nearest variable
 
 ## 6. Recursion without a base case
 
